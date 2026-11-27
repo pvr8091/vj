@@ -106,6 +106,12 @@
         "key": "09ab1cbe6c48a243",
         "expirydate": "18-12-2026",
         "Allowoffline": false
+   },
+   {
+        "device_id": "544384c1cd481121",
+        "key": "544384c1cd481121",
+        "expirydate": "28-12-2026",
+        "Allowoffline": false
    }
    
    
